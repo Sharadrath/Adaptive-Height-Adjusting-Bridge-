@@ -1,0 +1,47 @@
+Code Pin Mapping (from your sketch)
+
+Soil Moisture Sensor → A1 (analog input)
+
+Buzzer → Pin 3 (digital output)
+
+LED1 → Pin 10 (digital output)
+
+LED2 → Pin 11 (digital output)
+
+Servo1 → Pin 6 (PWM)
+
+Servo2 → Pin 7 (PWM)
+
+Correct Wiring Connections
+
+Soil Moisture Sensor
+
+VCC → 5V
+
+GND → GND
+
+AO → A1
+
+Buzzer
+
+Positive (+) → Pin 3
+
+Negative (–) → GND
+
+LEDs (with 220Ω resistors recommended)
+
+LED1 → Pin 10 (anode) → resistor → GND
+
+LED2 → Pin 11 (anode) → resistor → GND
+
+Servos
+
+Servo1: Signal → Pin 6
+
+Servo2: Signal → Pin 7
+
+Both Servos VCC → 5V
+
+Both Servos GND → GND
+
+ Important Note: Servos draw significant current. If they jitter or reset your Arduino, use an external 5V power supply (with common GND to Arduino)
