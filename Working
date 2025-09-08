@@ -1,0 +1,41 @@
+Features
+
+ Sensor-based monitoring – Continuously reads analog input values.
+
+ LED indication – Visual alert system for detected conditions.
+
+Buzzer alarm – Audible warning when thresholds are reached.
+
+ Servo-controlled adjustment – Bridge height adapts dynamically:
+
+Low range → Servo at 90°
+
+Medium range → Servo at 60°
+
+High range → Servo at 30°
+
+Normal condition → Servo resets to 0°
+
+ Real-time control with smooth transition and safety alerts.
+
+Hardware Used
+
+Arduino Uno / Nano
+
+Servo Motors (x2)
+
+Buzzer
+
+LEDs (x2)
+
+Analog Sensor (e.g., load, soil moisture, pressure sensor)
+
+How It Works
+
+The analog sensor reads environmental or load values.
+
+Based on the input range, the bridge height (servo angle) is adjusted.
+
+LEDs and buzzer provide visual & audible alerts during operation.
+
+In normal conditions, the system resets to its default state.
